@@ -392,3 +392,134 @@ body {
   from { opacity: 0; transform: translateY(16px); }
   to   { opacity: 1; transform: translateY(0);    }
 }
+
+/* Responsive */
+@media (max-width: 768px) {
+  .card-wrapper {
+    padding: 16px;
+    width: 100%;
+  }
+
+  .card {
+    border-radius: 26px;
+    padding: 64px 28px 34px;
+    max-width: 100%;
+  }
+
+  .name {
+    font-size: 44px;
+  }
+
+  .message {
+    font-size: 15px;
+    line-height: 1.75;
+  }
+
+  .heart-btn {
+    margin-top: 22px;
+    padding: 11px 22px;
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 480px) {
+  .card-wrapper {
+    padding: 10px;
+  }
+
+  .card {
+    border-radius: 22px;
+    padding: 58px 18px 26px;
+    border-width: 1px;
+  }
+
+  .flower-corner .flower-svg {
+    width: 22px;
+    height: 22px;
+  }
+
+  .fc-tl { top: 12px; left: 12px; }
+  .fc-tr { top: 12px; right: 12px; }
+  .fc-bl { bottom: 12px; left: 12px; }
+  .fc-br { bottom: 12px; right: 12px; }
+
+  .flower-crown {
+    gap: 10px;
+    padding-top: 6px;
+    min-height: 44px;
+    margin-bottom: 14px;
+  }
+
+  .flower-crown__svg {
+    width: 36px;
+    height: 44px;
+  }
+
+  .flower-crown__svg.flower-svg--tulip {
+    width: 32px;
+    height: 44px;
+  }
+
+  .to-label {
+    font-size: 12px;
+    letter-spacing: 1.5px;
+  }
+
+  .name {
+    font-size: 34px;
+  }
+
+  .subtitle {
+    font-size: 14px;
+    margin-bottom: 20px;
+  }
+
+  .icon-heart--sm {
+    width: 15px;
+    height: 15px;
+  }
+
+  .divider {
+    gap: 8px;
+    margin-bottom: 20px;
+  }
+
+  .divider-flourish {
+    width: 34px;
+    height: 18px;
+  }
+
+  .message {
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 24px;
+    padding: 0;
+  }
+
+  .signature-row {
+    gap: 8px;
+    margin-bottom: 8px;
+  }
+
+  .signature-line {
+    width: 24px;
+  }
+
+  .with-love {
+    font-size: 12px;
+  }
+
+  .heart-btn {
+    width: 100%;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 18px;
+    padding: 11px 14px;
+    font-size: 13px;
+  }
+
+  .icon-heart--btn {
+    width: 18px;
+    height: 18px;
+  }
+}
